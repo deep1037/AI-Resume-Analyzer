@@ -13,3 +13,10 @@ server/diag-atlas-conn.out.txt
 *.out.txt
 server/uploads/*
 !server/uploads/.gitkeep
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/resume_analyzer.db
