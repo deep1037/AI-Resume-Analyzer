@@ -395,3 +395,28 @@ This project is licensed under the **MIT License**. See the `LICENSE` file for d
 <p align="center">
   Built with ⚛️ React, 🟢 Node.js, and 🤖 AI · © 2026 AI Resume Analyzer
 </p>
+
+---
+
+## FastAPI Implementation
+
+This repository also includes a Python/FastAPI implementation for recruiters and Python backend roles:
+
+- Backend source: `backend/app/`
+- API tests: `backend/tests/`
+- Dependencies: `backend/requirements.txt`
+- Docker: `backend/Dockerfile` and `docker-compose.yml`
+- CI: `.github/workflows/ci.yml`
+- Progress tracker: `PROJECT_PROGRESS.md`
+
+Run the Python backend:
+
+```bash
+cd backend
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+The frontend should use `VITE_API_URL=http://localhost:8000`. The FastAPI implementation provides deterministic ATS scoring and TF-IDF job matching; it does not claim to replicate a proprietary employer ATS.
